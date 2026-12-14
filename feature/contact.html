@@ -35,7 +35,10 @@
     <!-- 因為google定義所以為search name = q -->
     <form action="https://www.google.com/search" target="_blank">
         <label for="keyword">關鍵字:</label>
-        <input type="text" name="q" id="keyword" >
+        <!-- id 要跟 for 的用字一樣 否則點關鍵字不會跳進輸入框 -->
+        <input type="text" name="q" id="keyword" > 
+        <!-- hidden 用法 -->
+        <input type="hidden" name="推薦人" value="Alan">
         <button type="submit" >查詢</button>
     </form>
 </body>
