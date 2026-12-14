@@ -8,8 +8,28 @@
 <body>
     <h1>聯絡我們</h1>
     <form action="#">
+        <label for="password">密碼</label>
+        <input type="password" id="password" name="password" >
         <label for="name">姓名</label>
-        <input type="text" id="name" name="name">
+        <!-- 文字類的輸入框  name為賦予送出去資料的意義 如姓名 綽號 帳號等  placeholder 佔位符號 -->
+        <input type="text" id="name" name="name" placeholder="請輸入您的姓名" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required >
+
+        <!-- SELCET = 選單 -->
+         <label for="product">商品</label>
+         <select name="product" id="product">
+            <option value="有機蘋果">有機蘋果</option>
+            <option value="香蕉">香蕉</option>
+            <option value="水梨">水梨</option>
+         </select>
+         <p>取貨方式</p>
+         <label>
+            <input type="radio" name="pickup" value="自取" checked>自取
+            <input type="radio" name="pickup" value="宅配" checked>宅配
+            <input type="checkbox" name="bag" value="yes">需要紙袋
+            <button type="reset">還原</button>
+         </label>
     </form>
 </body>
 </html>
