@@ -7,6 +7,40 @@
 </head>
 <body>
     <h1>產品介面</h1>
-    
+    <table>
+        <tr>
+            <th>種類</th>
+            <th>價格</th>
+        </tr>
+        <tr>
+            <td>蘋果</td>
+            <td>30 元</td>
+        </tr>
+        <tr>
+            <td>香蕉</td>
+            <td>50 元</td>
+        </tr>
+        <tr>
+            <td>鳳梨</td>
+            <td>70 元</td>
+        </tr>
+    </table>
+    <form action="#">
+        <label for="fruit">選擇商品</label>
+        <select name="fruit" id="fruit">
+            <option value="apple">蘋果</option>
+            <option value="banana">香蕉</option>
+            <option value="pinapple">鳳梨</option>
+        </select>
+        <label for="quantity">數量</label>
+        <input type="number" name="quantity" id="quantity" value="1" min="1">
+        <p>取貨方式</p>
+        <label ><input type="radio" name="pickup" checked >自取</label>
+        <label ><input type="radio" name="pickup" checked >宅配</label>
+        <label ><input type="checkbox" name="bag" value="yes">需要紙袋</label>
+        <label for="ord-name">姓名</label>
+        <input type="text" id="ord-name" name="name" placeholder="請輸入你的名字" required>
+        <button type="submit">送出</button>
+    </form>
 </body>
 </html>
