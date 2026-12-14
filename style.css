@@ -1,0 +1,13 @@
+body{
+    background-color: bisque;
+}
+h1 {
+    color: purple;
+}
+footer{
+    background-color: black;
+}
+footer p{
+    color:white;
+    text-align: center;
+}
