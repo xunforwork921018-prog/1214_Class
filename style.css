@@ -11,3 +11,9 @@ footer p{
     color:white;
     text-align: center;
 }
+nav a {
+    color: brown;
+}
+nav>a {
+    color: #000;
+}
