@@ -17,3 +17,14 @@ nav a {
 nav>a {
     color: #000;
 }
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: lightcoral;
+}
