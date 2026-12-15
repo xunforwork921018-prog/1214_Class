@@ -1,8 +1,12 @@
 body{
     background-color: bisque;
 }
-h1 {
+h1:hover {
     color: purple;
+    transform: translateX(5px) ;
+}
+h1{
+    transition: transform 0.3s;
 }
 footer{
     background-color: black;
